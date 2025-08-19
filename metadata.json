@@ -1,0 +1,5 @@
+{
+  "name": "Crypto Grid Trading Simulator",
+  "description": "A sophisticated simulator for testing high-leverage crypto grid trading strategies. Configure your parameters for pairs like PI/USDT, set leverage up to 125x, and run your strategy against a simulated market to analyze potential outcomes without any financial risk. An educational tool to understand complex trading mechanics.",
+  "requestFramePermissions": []
+}
